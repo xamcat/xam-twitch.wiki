@@ -9,9 +9,13 @@ Welcome to the xam-twitch wiki!
 3. [New Twitch API](https://dev.twitch.tv/docs/api/)
 
 # Episode 2 
-Watch on 8/13/19 https://www.twitch.tv/davidortinau
+[Build API wrapper - Building out discover tab, Font Awesome and Style Triggers](https://www.youtube.com/watch?v=h3j4s9YnxPk)
 
-# Episode 3
+# Episode 3a
+[Video player inception](https://www.youtube.com/watch?v=hP8F8P9vbVA)
+
+# Episode 3b
+Native video player
 Coming soon on https://www.twitch.tv/davidortinau
 
 # Episode 4
