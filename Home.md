@@ -15,8 +15,10 @@ Welcome to the xam-twitch wiki!
 [Video player inception](https://www.youtube.com/watch?v=hP8F8P9vbVA)
 
 # Episode 3b
-Native video player
-Coming soon on https://www.twitch.tv/davidortinau
+[Native iOS video player](https://www.youtube.com/watch?v=lC9WTV2i2Ws)
+
+# Episode 3c
+[Native Android video player](https://www.youtube.com/watch?v=KUa9BbWwQqE)
 
 # Episode 4
 Coming soon on https://www.twitch.tv/davidortinau
